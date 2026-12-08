@@ -1,6 +1,6 @@
 # 模型能力基准 · 一次会话评测
 
-**2026-12-08 专题：[Gateway Qwen 3.8 与 Qwen 4 对比评测](https://edgora-ai.github.io/llm-bench-report/qwen-gateway-20261208/)** · 骑车鳄鱼与黑洞两题，含首次超时、恢复后复测及作品对照图。此专题独立于历史主表。
+**2026-12-08 专题：[Gateway Qwen 3.8 与 Qwen 4 对比评测](https://huaer-ai.github.io/llm-bench-report/qwen-gateway-20261208/)** · 骑车鳄鱼与黑洞两题，含首次超时、恢复后复测及作品对照图。此专题独立于历史主表。
 
 固定任务、固定隔离环境下的模型一次会话完成度对比。2026-11-02 新增 opencode/beam-free 两题样本：推理经记录在案的算子网关路由（batch route_override，非官方 zen/inference 路由），条件与既有 opencode free 样本不同，不直接排名；opencode-go/iceman-contributor-free 因本机无 OpenCode Go 凭据未运行。新增样本视觉评分待人工复核。
 
