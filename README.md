@@ -1,5 +1,7 @@
 # 模型能力基准 · 一次会话评测
 
+**2026-12-12：[GPT-6.3-Astra 评测与实测录像](https://huaer-ai.github.io/llm-bench-report/gpt-6.3-astra-20261212/)** · [查看两条画廊记录](https://huaer-ai.github.io/llm-bench-report/?task_id=&purpose=benchmark&model_query=gpt-6.3-astra#gallery)。Claude Code 经 Gateway 运行两个独立会话，鳄鱼 20 分 25 秒，黑洞 26 分，自动检查分别通过 8/8、7/7 项，不是视觉评分。推理档位与计费未核实。鳄鱼提供经审核的沙箱预览；黑洞纹理超出单文件上限，仅提供截图与转码录像。主报告现为 153 条记录（130 条 benchmark、23 条 smoke），保留此前 151 条原有记录和所有历史日期文件。
+
 **2026-12-08 专题：[Gateway Qwen 3.8 与 Qwen 4 对比评测](https://huaer-ai.github.io/llm-bench-report/qwen-gateway-20261208/)** · 骑车鳄鱼与黑洞两题，含首次超时、恢复后复测及作品对照图。此专题独立于历史主表。
 
 固定任务、固定隔离环境下的模型一次会话完成度对比。2026-11-02 新增 opencode/beam-free 两题样本：推理经记录在案的算子网关路由（batch route_override，非官方 zen/inference 路由），条件与既有 opencode free 样本不同，不直接排名；opencode-go/iceman-contributor-free 因本机无 OpenCode Go 凭据未运行。新增样本视觉评分待人工复核。
